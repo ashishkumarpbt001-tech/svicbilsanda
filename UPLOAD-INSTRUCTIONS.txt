@@ -1,9 +1,16 @@
-Upload these files to the ROOT of your GitHub repository:
-- index.html (replace the existing index.html)
-- principal.jpg
-- school-gate.jpg
-- school-building-side.jpg
-- school-building-front.jpg
+SWAMI VIVEKANAND INTER COLLEGE WEBSITE UPDATE
 
-Upload the files themselves, not the containing folder, so all five files sit beside index.html.
-Commit changes. GitHub Pages will redeploy automatically.
+Upload these 5 files to the ROOT of the GitHub repository (same folder where index.html currently sits):
+1. index.html (replace the existing index.html)
+2. principal.jpg
+3. school-gate.jpg
+4. school-building-side.jpg
+5. school-building-front.jpg
+
+Do not upload this folder as a nested folder. Select the five files themselves.
+Then click Commit changes. GitHub Pages will deploy the update automatically.
+
+Admission form classes: Nursery, LKG, UKG, Class 1 through Class 12.
+PDF: click Download PDF and choose Save as PDF in the browser print dialog.
+WhatsApp: opens a prepared message to the school's first contact number; the user must press Send.
+Form entries are not stored on a website server.
