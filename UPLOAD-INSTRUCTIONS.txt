@@ -1,0 +1,9 @@
+Upload these files to the ROOT of your GitHub repository:
+- index.html (replace the existing index.html)
+- principal.jpg
+- school-gate.jpg
+- school-building-side.jpg
+- school-building-front.jpg
+
+Upload the files themselves, not the containing folder, so all five files sit beside index.html.
+Commit changes. GitHub Pages will redeploy automatically.
